@@ -1,16 +1,16 @@
 {
-  "version": "1.12.31",
-  "versionCode": 63,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.31-arm64.apk",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.31-arm64.apk",
+  "version": "1.12.32",
+  "versionCode": 64,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.32-arm64.apk",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.32-arm64.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/i82Jh4hadywb",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.31-arm64.apk"
+    "https://wwbpo.lanzouq.com/iyz7B4i0n7zi",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.32-arm64.apk"
   ],
-  "notes": "- 影视首页去掉刷新按钮，搜索移到豆瓣后面，新增收藏入口直达「我的收藏」\n- 顶部登录/搜索/收藏改为与一级 tab 同款样式并保留图标，统一居左排列\n- 记录与收藏改为确认键才切换页签，从收藏入口进入默认选中「我的收藏」",
+  "notes": "- 影视搜索合并 AI看剧 / 橘子 / 一起看 / 豆瓣，AI看剧结果优先展示\n- AI看剧新增「继续观看」，横卡显示进度、集数与来源，支持更多 / 清空\n- 播放失败提示移到画面中心并放大；记录页左右分区，续播 / 删除更顺手\n- 电视台分组数字按实际频道数显示，分组间距与「更多」按钮样式统一",
   "force": false,
-  "publishedAt": "2026-11-25T21:09:45+08:00",
-  "size": 6891489,
+  "publishedAt": "2026-12-01T16:30:37+08:00",
+  "size": 6911269,
   "runtime": "native",
   "lanzouPwd": "5jbh"
 }
