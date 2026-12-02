@@ -1,16 +1,16 @@
 {
-  "version": "1.12.32",
-  "versionCode": 64,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.32-arm64.apk",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.32-arm64.apk",
+  "version": "1.12.33",
+  "versionCode": 65,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.33-arm64.apk",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.33-arm64.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/iyz7B4i0n7zi",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.32-arm64.apk"
+    "https://wwbpo.lanzouq.com/i9LMX4i193pg",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.33-arm64.apk"
   ],
-  "notes": "- 影视搜索合并 AI看剧 / 橘子 / 一起看 / 豆瓣，AI看剧结果优先展示\n- AI看剧新增「继续观看」，横卡显示进度、集数与来源，支持更多 / 清空\n- 播放失败提示移到画面中心并放大；记录页左右分区，续播 / 删除更顺手\n- 电视台分组数字按实际频道数显示，分组间距与「更多」按钮样式统一",
+  "notes": "- 修复：应用内更新走不到蓝奏云（蓝奏云换了直链接口域名，客户端已跟随）\n- 优化：接口地址改为从中间页提取，蓝奏云以后再换域名不用跟着发版",
   "force": false,
-  "publishedAt": "2026-12-01T16:30:37+08:00",
-  "size": 6911269,
+  "publishedAt": "2026-12-01T19:45:25+08:00",
+  "size": 6912558,
   "runtime": "native",
   "lanzouPwd": "5jbh"
 }

@@ -1,15 +1,15 @@
 {
-  "version": "2.4.14",
-  "versionCode": 77,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.14/JuShi-2.4.14.apk",
-  "size": 32719212,
-  "notes": "修复：AI看剧分组「更多」错查成同一份榜单（韩剧/日剧/美剧现在各查各的）\r\n优化：AI看剧二级分类改用胶囊样式，与橘子/一起看/豆瓣保持一致\r\n优化：频道卡片右上角收藏心形图标缩小，不再压住卡片画面\r\n新增：韩剧、院线热映等分组补上「更多」入口",
+  "version": "2.4.15",
+  "versionCode": 78,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.15/JuShi-2.4.15.apk",
+  "size": 32722000,
+  "notes": "修复：应用内更新走不到蓝奏云（蓝奏云换了接口域名，客户端已跟随）\r\n修复：AI看剧分组「更多」错查成同一份榜单（韩剧/日剧/美剧现在各查各的）\r\n优化：AI看剧二级分类改用胶囊样式，与橘子/一起看/豆瓣保持一致\r\n优化：频道卡片右上角收藏心形图标缩小，不再压住卡片画面",
   "force": false,
-  "publishedAt": "2026-12-01T19:24:50+08:00",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.14/JuShi-2.4.14.apk",
+  "publishedAt": "2026-12-01T19:43:11+08:00",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.15/JuShi-2.4.15.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/i6dk84i16sha",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.14/JuShi-2.4.14.apk"
+    "https://wwbpo.lanzouq.com/ijISg4i18tkb",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.15/JuShi-2.4.15.apk"
   ],
   "lanzouPwd": "5jbh"
 }
