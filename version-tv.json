@@ -1,16 +1,16 @@
 {
-  "version": "1.12.33",
-  "versionCode": 65,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.33-arm64.apk",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.33-arm64.apk",
+  "version": "1.12.35",
+  "versionCode": 67,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.35-arm64.apk",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.35-arm64.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/i9LMX4i193pg",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.33-arm64.apk"
+    "https://wwbpo.lanzouq.com/izCNS4ipli4b",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.35-arm64.apk"
   ],
-  "notes": "- 修复：应用内更新走不到蓝奏云（蓝奏云换了直链接口域名，客户端已跟随）\n- 优化：接口地址改为从中间页提取，蓝奏云以后再换域名不用跟着发版",
+  "notes": "- 修复：AI看剧官方线路 / 专享4K 切换后提示不可用——票据过期会自动刷新重取，官方签名地址超过 60 秒也会重新解析，解析预算放宽到 18 秒\n- 修复：官方线路「词元」被反复预热解析耗尽后仍逐条重试；现在识别 402「今日词元已用完」后直接走采集直链，面板隐藏官方线路并提示次日恢复\n- 优化：详情页预热只解析 1 条官方线路、只预检前 10 条，命中更快；播放时最多等预热 4 秒，等不到就取消在跑的任务，不再两套流程并发抢带宽\n- 修复：起播不再把「跳过片头」当起点直接跳到 90 秒（会丢掉预热好的头部数据、首帧变慢，还会卡住触发反复换源）；片头改用面板上的「跳过片头」按钮\n- 修复：选中的官方线路没地址时不再排在最前面，起播少撞一条空线",
   "force": false,
-  "publishedAt": "2026-12-01T19:45:25+08:00",
-  "size": 6912558,
+  "publishedAt": "2026-12-06T19:49:55+08:00",
+  "size": 6929346,
   "runtime": "native",
   "lanzouPwd": "5jbh"
 }
