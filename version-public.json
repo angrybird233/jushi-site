@@ -1,15 +1,15 @@
 {
-  "version": "2.4.15",
-  "versionCode": 78,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.15/JuShi-2.4.15.apk",
-  "size": 32722000,
-  "notes": "修复：应用内更新走不到蓝奏云（蓝奏云换了接口域名，客户端已跟随）\r\n修复：AI看剧分组「更多」错查成同一份榜单（韩剧/日剧/美剧现在各查各的）\r\n优化：AI看剧二级分类改用胶囊样式，与橘子/一起看/豆瓣保持一致\r\n优化：频道卡片右上角收藏心形图标缩小，不再压住卡片画面",
+  "version": "2.4.16",
+  "versionCode": 79,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.16/JuShi-2.4.16.apk",
+  "size": 32802904,
+  "notes": "新增：支持亮色主题，设置里可选「跟随系统 / 亮色 / 暗色」\r\n新增：豆瓣入口的影片现在可以收藏，播放记录也会标出来源\r\n新增：平台直播搜索会记住历史关键词，点一下就能重新搜索\r\n优化：更新弹窗改成固定宽度、百分比进度条，说明更简洁",
   "force": false,
-  "publishedAt": "2026-12-01T19:43:11+08:00",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.15/JuShi-2.4.15.apk",
+  "publishedAt": "2026-12-08T18:00:25+08:00",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.16/JuShi-2.4.16.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/ijISg4i18tkb",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.15/JuShi-2.4.15.apk"
+    "https://wwbpo.lanzouq.com/iHd6Q4iz8epa",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.16/JuShi-2.4.16.apk"
   ],
   "lanzouPwd": "5jbh"
 }
