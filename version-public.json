@@ -1,15 +1,15 @@
 {
-  "version": "2.4.16",
-  "versionCode": 79,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.16/JuShi-2.4.16.apk",
-  "size": 32802904,
-  "notes": "新增：支持亮色主题，设置里可选「跟随系统 / 亮色 / 暗色」\r\n新增：豆瓣入口的影片现在可以收藏，播放记录也会标出来源\r\n新增：平台直播搜索会记住历史关键词，点一下就能重新搜索\r\n优化：更新弹窗改成固定宽度、百分比进度条，说明更简洁",
+  "version": "2.4.18",
+  "versionCode": 81,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.18/JuShi-2.4.18.apk",
+  "size": 32817524,
+  "notes": "修复：从虎牙切到斗鱼/B站/电视台后其它平台也一卡一卡的问题",
   "force": false,
-  "publishedAt": "2026-12-08T18:00:25+08:00",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.16/JuShi-2.4.16.apk",
+  "publishedAt": "2026-12-11T00:01:13+08:00",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.18/JuShi-2.4.18.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/iHd6Q4iz8epa",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.16/JuShi-2.4.16.apk"
+    "https://wwbpo.lanzouq.com/iCvN54j9a30b",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.18/JuShi-2.4.18.apk"
   ],
   "lanzouPwd": "5jbh"
 }
