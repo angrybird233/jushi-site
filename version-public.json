@@ -1,15 +1,15 @@
 {
-  "version": "2.4.18",
-  "versionCode": 81,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.18/JuShi-2.4.18.apk",
-  "size": 32817524,
-  "notes": "修复：从虎牙切到斗鱼/B站/电视台后其它平台也一卡一卡的问题",
+  "version": "2.4.20",
+  "versionCode": 83,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.20/JuShi-2.4.20.apk",
+  "size": 32857364,
+  "notes": "- 新增：底部导航栏换成水滴胶囊切换动画，图标弹跳更跟手\r\n- 优化：直播分类弹窗改为全屏，带上滑进出场动画、顶部圆角\r\n- 优化：电视台播放页详情底部按钮改为卡片化排布，更整齐\r\n- 修复：分类弹窗文字下方的黄色装饰线",
   "force": false,
-  "publishedAt": "2026-12-11T00:01:13+08:00",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.18/JuShi-2.4.18.apk",
+  "publishedAt": "2026-12-12T13:57:07+08:00",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.20/JuShi-2.4.20.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/iCvN54j9a30b",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.18/JuShi-2.4.18.apk"
+    "https://wwbpo.lanzouq.com/iNd0Y4jfm3aj",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/releases/v2.4.20/JuShi-2.4.20.apk"
   ],
   "lanzouPwd": "5jbh"
 }

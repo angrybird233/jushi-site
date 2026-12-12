@@ -1,16 +1,16 @@
 {
-  "version": "1.12.37",
-  "versionCode": 69,
-  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.37-arm64.apk",
-  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.37-arm64.apk",
+  "version": "1.12.38",
+  "versionCode": 70,
+  "apkUrl": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.38-arm64.apk",
+  "apkUrlFallback": "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.38-arm64.apk",
   "apkUrls": [
-    "https://wwbpo.lanzouq.com/i9lef4j7ndhe",
-    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.37-arm64.apk"
+    "https://wwbpo.lanzouq.com/iZeqI4jcv24d",
+    "https://pub-cf92782c109446ce9508cffad27aac8a.r2.dev/tv/JuShiTV-TV-v1.12.38-arm64.apk"
   ],
-  "notes": "- 修复：虎牙直播「播几秒卡一下」——取流改为后台轮询，慢请求不再卡住播放；并自动挑选缓冲最深的线路\n- 修复：虎牙部分直播间（金铲铲分区等）起播慢、反复转圈——首帧普遍在 1 秒内，边缘 403 自动换线\n- 优化：虎牙直播缓冲加深到几秒，弱网或 CDN 边缘节点抖动时也不容易卡顿",
+  "notes": "- 修复：影视「一起看」首页加载失败、只显示「服务器繁忙」\n- 修复：一起看频道榜 / 专题列表拉不到内容",
   "force": false,
-  "publishedAt": "2026-12-10T16:27:14+08:00",
-  "size": 6941446,
+  "publishedAt": "2026-12-11T18:58:06+08:00",
+  "size": 6941436,
   "runtime": "native",
   "lanzouPwd": "5jbh"
 }
